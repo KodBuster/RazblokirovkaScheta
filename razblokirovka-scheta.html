@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============ SEO META ============
+  Title: главный ключ «разблокировка расчетного счета» + бренд
+  Description: ключи «снятие блокировки», «115-ФЗ», «налоговая», «ст. 76 НК РФ» + оффер
+  Рекомендуемый URL: япомогаю.рф/razblokirovka-raschetnogo-scheta
+-->
+<title>Разблокировка расчетного счета — снятие блокировки по 115-ФЗ и ст. 76 НК РФ | ЯПомогаю.рф</title>
+<meta name="description" content="Профессиональная юридическая помощь в разблокировке расчетного счета: блокировки ФНС по ст. 76 НК РФ, ограничения банка по 115-ФЗ, судебные аресты. 12 000+ завершенных дел, 18 лет практики, работа по всей России. Снятие ограничений от 3 рабочих дней.">
+<meta name="keywords" content="разблокировка расчетного счета, снятие блокировки счета, блокировка счета налоговой, 115-ФЗ разблокировка, ст 76 НК РФ, арест счета, юрист по налоговым спорам">
+<meta property="og:title" content="Разблокировка расчетного счета — ЯПомогаю.рф">
+<meta property="og:description" content="Восстанавливаем доступ к вашим активам. В правовом поле. В установленные сроки. 12 000+ дел, 98% положительных решений.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="canonical" href="https://япомогаю.рф/razblokirovka-raschetnogo-scheta">
+
+<!-- Fonts: Playfair Display (заголовки) + Inter (текст) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        navy:    { DEFAULT:'#0F172A', 800:'#16203A', 700:'#1E2A4A', 600:'#28365C' },
+        indigo:  { brand:'#4F46E5', soft:'#6366F1', pale:'#EEF0FE' },
+        gold:    { DEFAULT:'#C6A75E', soft:'#D9C08A', pale:'#F4ECDB' },
+        cream:   { DEFAULT:'#FAF7F2', deep:'#F2EDE4' },
+        ink:     { DEFAULT:'#1C2333', soft:'#4B5468', mute:'#7A8296' }
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"','Georgia','serif'],
+        sans:  ['Inter','system-ui','-apple-system','sans-serif']
+      },
+      maxWidth: { measure:'68ch' }
+    }
+  }
+}
+</script>
+
+<!-- Alpine.js v3 + плагин collapse (для FAQ-аккордеона) -->
+<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+<style>
+  :root { --ease-out: cubic-bezier(0.22, 1, 0.36, 1); }
+  html { -webkit-font-smoothing: antialiased; }
+  body { font-family: Inter, system-ui, sans-serif; color:#1C2333; background:#FAF7F2; }
+
+  /* Scroll-reveal (AOS-style, свой IntersectionObserver, без внешней библиотеки) */
+  [data-reveal] { opacity:0; transform:translateY(26px); transition:opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+  [data-reveal].is-visible { opacity:1; transform:none; }
+  [data-reveal="left"]  { transform:translateX(-30px); }
+  [data-reveal="right"] { transform:translateX(30px); }
+  [data-reveal="left"].is-visible, [data-reveal="right"].is-visible { transform:none; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] { opacity:1 !important; transform:none !important; transition:none !important; }
+  }
+
+  /* Glassmorphism: только header и hero-карточка, точечно */
+  .glass-dark  { background:rgba(15,23,42,.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); }
+  .glass-panel { background:rgba(255,255,255,.07); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,.14); }
+
+  /* Тонкая золотая линия под серифными заголовками секций */
+  .rule-gold { width:56px; height:2px; background:#C6A75E; }
+
+  /* Микровзаимодействия */
+  .btn-lift { transition:transform .35s var(--ease-out), box-shadow .35s var(--ease-out); }
+  .btn-lift:hover { transform:translateY(-2px); box-shadow:0 12px 28px -10px rgba(79,70,229,.45); }
+  .card-lift { transition:transform .45s var(--ease-out), box-shadow .45s var(--ease-out), border-color .45s var(--ease-out); }
+  .card-lift:hover { transform:translateY(-4px); box-shadow:0 18px 40px -18px rgba(15,23,42,.18); }
+
+  /* Пульс плавающей кнопки WhatsApp */
+  @keyframes wa-pulse { 0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)} 70%{box-shadow:0 0 0 16px rgba(37,211,102,0)} 100%{box-shadow:0 0 0 0 rgba(37,211,102,0)} }
+  .wa-pulse { animation:wa-pulse 2.6s infinite; }
+  @media (prefers-reduced-motion: reduce) { .wa-pulse { animation:none; } }
+
+  [x-cloak] { display:none !important; }
+</style>
+</head>
+
+<body x-data="pageApp()" x-init="init()" class="antialiased">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed inset-x-0 top-0 z-40 glass-dark border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8">
+    <div class="flex h-16 items-center justify-between gap-4">
+      <a href="#top" class="flex items-baseline gap-2 shrink-0">
+        <span class="font-serif text-xl md:text-2xl font-semibold text-white tracking-tight">ЯПомогаю<span class="text-gold">.рф</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm text-slate-300">
+        <a href="#directions" class="hover:text-white transition-colors">Основания блокировки</a>
+        <a href="#process" class="hover:text-white transition-colors">Порядок работы</a>
+        <a href="#cases" class="hover:text-white transition-colors">Практика</a>
+        <a href="#experts" class="hover:text-white transition-colors">Юристы</a>
+        <a href="#faq" class="hover:text-white transition-colors">Вопросы</a>
+      </nav>
+      <div class="flex items-center gap-3 md:gap-5">
+        <a href="tel:88005553535" class="hidden md:block text-sm font-semibold text-white tracking-wide hover:text-gold-soft transition-colors">8 800 555-35-35</a>
+        <button @click="openModal('header')" class="btn-lift rounded-full bg-indigo-brand px-4 md:px-5 py-2.5 text-sm font-semibold text-white">
+          Консультация
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="top" class="relative overflow-hidden bg-navy text-white">
+  <!-- фоновая геометрия -->
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+    <div class="absolute -top-40 -right-40 h-[560px] w-[560px] rounded-full bg-indigo-brand/20 blur-3xl"></div>
+    <div class="absolute bottom-0 -left-48 h-[420px] w-[420px] rounded-full bg-gold/10 blur-3xl"></div>
+    <svg class="absolute inset-0 h-full w-full opacity-[0.05]" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="white" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#grid)"/></svg>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-5 lg:px-8 pt-32 pb-20 lg:pt-44 lg:pb-28">
+    <div class="grid gap-14 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
+      <div data-reveal>
+        <p class="mb-5 inline-flex items-center gap-2.5 rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-slate-300">
+          <span class="h-1.5 w-1.5 rounded-full bg-gold"></span>
+          Профессиональная юридическая защита высшего уровня по всей России
+        </p>
+        <h1 class="font-serif text-4xl leading-[1.12] md:text-5xl xl:text-[3.4rem] font-semibold tracking-tight">
+          Разблокировка расчетного&nbsp;счета<br>
+          <span class="text-gold-soft italic">в правовом поле и в установленные сроки</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+          Восстанавливаем доступ организаций и предпринимателей к денежным средствам при ограничениях ФНС по ст.&nbsp;76 НК&nbsp;РФ, приостановлении операций банком в рамках 115-ФЗ и судебных арестах. Снятие ограничений — от&nbsp;3&nbsp;рабочих дней в типовых ситуациях.
+        </p>
+        <div class="mt-9 flex flex-col sm:flex-row gap-4">
+          <button @click="openModal('hero')" class="btn-lift rounded-full bg-indigo-brand px-8 py-4 text-base font-semibold text-white text-center">
+            Записаться на консультацию
+          </button>
+          <a href="https://wa.me/78005553535" target="_blank" rel="noopener" class="btn-lift rounded-full border border-white/25 px-8 py-4 text-base font-semibold text-white text-center hover:bg-white/5">
+            Написать в WhatsApp
+          </a>
+        </div>
+        <p class="mt-5 text-sm text-slate-400">Первичный правовой анализ ситуации — бесплатно и конфиденциально.</p>
+      </div>
+
+      <!-- Glass-карточка: экспресс-оценка -->
+      <div data-reveal="right" class="glass-panel rounded-3xl p-7 md:p-8">
+        <template x-if="forms.heroCard.sent">
+          <div class="py-10 text-center">
+            <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white/10">
+              <svg class="h-8 w-8 text-gold-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h2 class="mt-5 font-serif text-2xl font-semibold">Заявка принята</h2>
+            <p class="mt-2 text-sm text-slate-300">Профильный юрист свяжется с вами в течение 30 минут в рабочее время.</p>
+          </div>
+        </template>
+        <div x-show="!forms.heroCard.sent">
+        <h2 class="font-serif text-2xl font-semibold">Экспресс-оценка ситуации</h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-300">Опишите обстоятельства — профильный юрист определит правовое основание блокировки и перспективы её снятия в течение 15&nbsp;минут.</p>
+        <form class="mt-6 space-y-4" @submit.prevent="submitForm('hero-card')">
+          <div>
+            <label for="hero-name" class="sr-only">Ваше имя</label>
+            <input id="hero-name" type="text" required x-model="forms.heroCard.name" placeholder="Ваше имя"
+                   class="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3.5 text-sm text-white placeholder-slate-400 outline-none focus:border-gold-soft transition-colors">
+          </div>
+          <div>
+            <label for="hero-phone" class="sr-only">Телефон</label>
+            <input id="hero-phone" type="tel" required x-model="forms.heroCard.phone" placeholder="+7 (___) ___-__-__"
+                   class="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3.5 text-sm text-white placeholder-slate-400 outline-none focus:border-gold-soft transition-colors">
+          </div>
+          <div>
+            <label for="hero-basis" class="sr-only">Основание блокировки</label>
+            <select id="hero-basis" x-model="forms.heroCard.basis"
+                    class="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3.5 text-sm text-white outline-none focus:border-gold-soft transition-colors [&>option]:text-ink">
+              <option value="" class="text-slate-500">Основание блокировки (если известно)</option>
+              <option>Решение налогового органа (ст. 76 НК РФ)</option>
+              <option>Ограничение банка (115-ФЗ)</option>
+              <option>Судебный арест / исполнительное производство</option>
+              <option>Основание неизвестно</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-lift w-full rounded-xl bg-gold px-4 py-4 text-sm font-bold uppercase tracking-wide text-navy">
+            Получить оценку юриста
+          </button>
+          <p class="text-[11px] leading-snug text-slate-400">Нажимая кнопку, вы соглашаетесь с <a href="#" class="underline decoration-slate-500 hover:text-slate-300">политикой обработки персональных данных</a> (152-ФЗ).</p>
+        </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST-БАР ================= -->
+<section class="border-b border-navy/10 bg-cream-deep">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-14">
+    <div class="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4" data-reveal>
+      <div class="text-center lg:text-left">
+        <p class="font-serif text-4xl lg:text-5xl font-semibold text-navy">12&nbsp;000+</p>
+        <p class="mt-2 text-sm text-ink-soft">завершённых дел о снятии ограничений со счетов</p>
+      </div>
+      <div class="text-center lg:text-left">
+        <p class="font-serif text-4xl lg:text-5xl font-semibold text-navy">98%</p>
+        <p class="mt-2 text-sm text-ink-soft">обращений завершаются положительным результатом</p>
+      </div>
+      <div class="text-center lg:text-left">
+        <p class="font-serif text-4xl lg:text-5xl font-semibold text-navy">18&nbsp;лет</p>
+        <p class="mt-2 text-sm text-ink-soft">практики в налоговых и банковских спорах</p>
+      </div>
+      <div class="text-center lg:text-left">
+        <p class="font-serif text-4xl lg:text-5xl font-semibold text-navy">100&nbsp;млн&nbsp;₽</p>
+        <p class="mt-2 text-sm text-ink-soft">страхование профессиональной ответственности</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ОСНОВАНИЯ БЛОКИРОВКИ / НАПРАВЛЕНИЯ ПОМОЩИ ================= -->
+<section id="directions" class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+  <div class="max-w-2xl" data-reveal>
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-brand">Направления помощи</p>
+    <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold text-navy">Работаем со всеми правовыми основаниями блокировки</h2>
+    <div class="rule-gold mt-5"></div>
+    <p class="mt-5 text-ink-soft leading-relaxed">Каждое основание требует собственной процессуальной стратегии. Мы определяем норму, на которой построено ограничение, и применяем предусмотренный законом механизм его снятия.</p>
+  </div>
+
+  <div class="mt-12 grid gap-6 md:grid-cols-2">
+    <article data-reveal class="card-lift rounded-2xl border border-navy/10 bg-white p-8">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="font-serif text-xl font-semibold text-navy">Приостановление операций налоговым органом</h3>
+        <span class="shrink-0 rounded-full bg-indigo-pale px-3 py-1 text-xs font-semibold text-indigo-brand">ст. 76 НК РФ</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-ink-soft">Непредставление деклараций и расчётов, отрицательное сальдо единого налогового счёта, нарушение порядка электронного документооборота с инспекцией, обеспечительные меры по итогам проверки.</p>
+      <p class="mt-4 text-sm leading-relaxed text-ink"><span class="font-semibold text-navy">Механизм снятия:</span> устранение основания, мотивированные заявления в ИФНС, контроль исполнения инспекцией однодневного срока по п. 3.1 ст. 76 НК РФ, при бездействии — жалоба в вышестоящий орган и взыскание процентов.</p>
+    </article>
+
+    <article data-reveal class="card-lift rounded-2xl border border-navy/10 bg-white p-8">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="font-serif text-xl font-semibold text-navy">Ограничения банка в рамках противолегализационного контроля</h3>
+        <span class="shrink-0 rounded-full bg-indigo-pale px-3 py-1 text-xs font-semibold text-indigo-brand">115-ФЗ</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-ink-soft">Отказ в проведении операции, блокировка дистанционного обслуживания, запросы документов по операциям, включение в списки высокого уровня риска (платформа «Знай своего клиента»).</p>
+      <p class="mt-4 text-sm leading-relaxed text-ink"><span class="font-semibold text-navy">Механизм снятия:</span> юридически выверенный пакет документов, обосновывающий экономический смысл операций; при отказе — обращение в межведомственную комиссию Банка России в порядке Указания ЦБ РФ № 4760-У и судебная защита.</p>
+    </article>
+
+    <article data-reveal class="card-lift rounded-2xl border border-navy/10 bg-white p-8">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="font-serif text-xl font-semibold text-navy">Арест средств по судебному акту</h3>
+        <span class="shrink-0 rounded-full bg-indigo-pale px-3 py-1 text-xs font-semibold text-indigo-brand">АПК / ГПК РФ</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-ink-soft">Обеспечительные меры по искам контрагентов, аресты в рамках уголовного судопроизводства, ограничение распоряжения средствами до разрешения спора по существу.</p>
+      <p class="mt-4 text-sm leading-relaxed text-ink"><span class="font-semibold text-navy">Механизм снятия:</span> ходатайства об отмене или замене обеспечительных мер, встречное обеспечение, обжалование судебных актов в апелляционном и кассационном порядке.</p>
+    </article>
+
+    <article data-reveal class="card-lift rounded-2xl border border-navy/10 bg-white p-8">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="font-serif text-xl font-semibold text-navy">Взыскание в рамках исполнительного производства</h3>
+        <span class="shrink-0 rounded-full bg-indigo-pale px-3 py-1 text-xs font-semibold text-indigo-brand">229-ФЗ</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-ink-soft">Постановления судебных приставов об обращении взыскания на денежные средства, аресты сверх суммы долга, списания по оспоримым исполнительным документам.</p>
+      <p class="mt-4 text-sm leading-relaxed text-ink"><span class="font-semibold text-navy">Механизм снятия:</span> оспаривание постановлений и действий пристава, снижение объёма ареста до суммы требований, рассрочка и отсрочка исполнения, прекращение производства.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= ПОЧЕМУ ВЫБИРАЮТ ================= -->
+<section class="bg-navy text-white">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+    <div class="grid gap-12 lg:grid-cols-[.9fr_1.1fr]">
+      <div data-reveal="left">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft">Почему «ЯПомогаю.рф»</p>
+        <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold leading-tight">Экспертиза уровня федеральной юридической практики</h2>
+        <div class="rule-gold mt-5"></div>
+        <p class="mt-6 max-w-measure text-slate-300 leading-relaxed">Блокировка счёта — это всегда конкретная правовая норма и конкретный государственный орган или банк на другой стороне. Мы не предлагаем универсальных решений: стратегия строится на анализе документов и правоприменительной практики по аналогичным делам.</p>
+        <button @click="openModal('why')" class="btn-lift mt-9 rounded-full bg-indigo-brand px-8 py-4 text-sm font-semibold">Обсудить вашу ситуацию</button>
+      </div>
+
+      <ol class="grid gap-x-10 gap-y-9 sm:grid-cols-2" data-reveal="right">
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">01</span>
+          <h3 class="mt-2 font-semibold">Профильная специализация</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Делами занимаются юристы, практикующие исключительно в области налоговых и банковских споров, а не специалисты широкого профиля.</p>
+        </li>
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">02</span>
+          <h3 class="mt-2 font-semibold">Прямое взаимодействие с органами</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Представляем интересы доверителя в ИФНС, банках, межведомственной комиссии Банка России и судах по нотариальной доверенности.</p>
+        </li>
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">03</span>
+          <h3 class="mt-2 font-semibold">Финансовая ответственность</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Профессиональная ответственность застрахована на 100 млн ₽. Условия ответственности закреплены в договоре.</p>
+        </li>
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">04</span>
+          <h3 class="mt-2 font-semibold">Конфиденциальность</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Сведения о доверителе и обстоятельствах дела охраняются договором и режимом адвокатской тайны привлекаемых адвокатов.</p>
+        </li>
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">05</span>
+          <h3 class="mt-2 font-semibold">Прозрачная методология</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">До заключения договора вы получаете письменное правовое заключение: основание блокировки, план действий, сроки и стоимость.</p>
+        </li>
+        <li>
+          <span class="font-serif text-3xl text-gold-soft">06</span>
+          <h3 class="mt-2 font-semibold">Вся Россия, дистанционно</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-400">Работаем во всех субъектах РФ: электронный документооборот, представительство в региональных инспекциях и судах.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= КАК МЫ РАБОТАЕМ ================= -->
+<section id="process" class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+  <div class="max-w-2xl" data-reveal>
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-brand">Порядок работы</p>
+    <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold text-navy">Четыре этапа — от анализа до снятия ограничений</h2>
+    <div class="rule-gold mt-5"></div>
+  </div>
+
+  <div class="relative mt-14">
+    <div class="absolute left-6 top-2 bottom-2 hidden w-px bg-navy/15 md:block" aria-hidden="true"></div>
+    <ol class="space-y-10 md:space-y-12">
+      <li class="relative md:pl-20" data-reveal>
+        <span class="absolute left-0 top-0 hidden h-12 w-12 items-center justify-center rounded-full border border-gold bg-cream font-serif text-lg font-semibold text-navy md:flex">1</span>
+        <h3 class="font-serif text-xl font-semibold text-navy"><span class="mr-2 font-sans text-base text-gold md:hidden">01.</span>Правовой аудит ситуации</h3>
+        <p class="mt-2 max-w-measure text-sm leading-relaxed text-ink-soft">Запрашиваем решения о приостановлении операций, требования банка, выписки и данные сервисов ФНС. Устанавливаем точное правовое основание блокировки и круг вовлечённых органов. Срок — в день обращения.</p>
+      </li>
+      <li class="relative md:pl-20" data-reveal>
+        <span class="absolute left-0 top-0 hidden h-12 w-12 items-center justify-center rounded-full border border-gold bg-cream font-serif text-lg font-semibold text-navy md:flex">2</span>
+        <h3 class="font-serif text-xl font-semibold text-navy"><span class="mr-2 font-sans text-base text-gold md:hidden">02.</span>Стратегия и правовое заключение</h3>
+        <p class="mt-2 max-w-measure text-sm leading-relaxed text-ink-soft">Готовим письменное заключение: применимые нормы, последовательность процессуальных действий, прогноз сроков и фиксированная стоимость. Решение о сотрудничестве вы принимаете на основании документа, а не устных обещаний.</p>
+      </li>
+      <li class="relative md:pl-20" data-reveal>
+        <span class="absolute left-0 top-0 hidden h-12 w-12 items-center justify-center rounded-full border border-gold bg-cream font-serif text-lg font-semibold text-navy md:flex">3</span>
+        <h3 class="font-serif text-xl font-semibold text-navy"><span class="mr-2 font-sans text-base text-gold md:hidden">03.</span>Взаимодействие с органами и банком</h3>
+        <p class="mt-2 max-w-measure text-sm leading-relaxed text-ink-soft">Полностью принимаем на себя коммуникацию: заявления и жалобы в ИФНС, пакеты документов для банка, обращения в комиссию Банка России, при необходимости — судебные процедуры. Вы получаете регулярные отчёты о ходе дела.</p>
+      </li>
+      <li class="relative md:pl-20" data-reveal>
+        <span class="absolute left-0 top-0 hidden h-12 w-12 items-center justify-center rounded-full border border-gold bg-cream font-serif text-lg font-semibold text-navy md:flex">4</span>
+        <h3 class="font-serif text-xl font-semibold text-navy"><span class="mr-2 font-sans text-base text-gold md:hidden">04.</span>Снятие ограничений и профилактика</h3>
+        <p class="mt-2 max-w-measure text-sm leading-relaxed text-ink-soft">Контролируем фактическое возобновление операций по счёту. По завершении дела передаём рекомендации по предупреждению повторных блокировок: документообороту, платёжной дисциплине и работе с запросами банка. В типовых ситуациях ограничения снимаются в срок от 3 рабочих дней.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= ПРАКТИКА / КЕЙСЫ ================= -->
+<section id="cases" class="bg-cream-deep border-y border-navy/10">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+    <div class="max-w-2xl" data-reveal>
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-brand">Практика</p>
+      <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold text-navy">Результаты, выраженные в цифрах и сроках</h2>
+      <div class="rule-gold mt-5"></div>
+      <p class="mt-5 text-ink-soft leading-relaxed">Ниже — обезличенные дела из практики последних месяцев. Наименования доверителей не раскрываются в силу договорных обязательств о конфиденциальности.</p>
+    </div>
+
+    <div class="mt-12 grid gap-6 lg:grid-cols-3">
+      <article data-reveal class="card-lift flex flex-col rounded-2xl bg-white p-8 border border-navy/10">
+        <p class="text-xs font-semibold uppercase tracking-wide text-indigo-brand">ст. 76 НК РФ · производственная компания</p>
+        <h3 class="mt-3 font-serif text-lg font-semibold leading-snug text-navy">Приостановление операций из-за отрицательного сальдо ЕНС на 4,2 млн ₽</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">Сальдо сформировалось из-за ошибочного отражения платежей инспекцией. Подготовлены заявление об актуализации сальдо ЕНС и обращение через сервис ФНС «Оперативная помощь».</p>
+        <p class="mt-auto pt-5 text-sm"><span class="font-semibold text-navy">Результат:</span> сальдо скорректировано, счёт разблокирован за 3 рабочих дня без уплаты спорной суммы.</p>
+      </article>
+
+      <article data-reveal class="card-lift flex flex-col rounded-2xl bg-white p-8 border border-navy/10">
+        <p class="text-xs font-semibold uppercase tracking-wide text-indigo-brand">115-ФЗ · оптовая торговля</p>
+        <h3 class="mt-3 font-serif text-lg font-semibold leading-snug text-navy">Отказ банка в проведении операций, под ограничением 17,8 млн ₽</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">Банк квалифицировал операции как сомнительные. Сформирован пакет из 42 документов, обосновывающий хозяйственный смысл сделок; подготовлена позиция для межведомственной комиссии Банка России.</p>
+        <p class="mt-auto pt-5 text-sm"><span class="font-semibold text-navy">Результат:</span> ограничения сняты на уровне банка за 9 рабочих дней, до рассмотрения комиссией дело не дошло.</p>
+      </article>
+
+      <article data-reveal class="card-lift flex flex-col rounded-2xl bg-white p-8 border border-navy/10">
+        <p class="text-xs font-semibold uppercase tracking-wide text-indigo-brand">229-ФЗ · строительный подряд</p>
+        <h3 class="mt-3 font-serif text-lg font-semibold leading-snug text-navy">Арест приставом всех счетов при долге 1,1 млн ₽</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">Взыскание было обращено на средства, многократно превышающие сумму требований, что парализовало расчёты с поставщиками и выплату заработной платы.</p>
+        <p class="mt-auto pt-5 text-sm"><span class="font-semibold text-navy">Результат:</span> арест снижен до суммы долга за 4 рабочих дня, операционная деятельность восстановлена; задолженность реструктурирована.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ЭКСПЕРТЫ ================= -->
+<section id="experts" class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+  <div class="max-w-2xl" data-reveal>
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-brand">Наши эксперты</p>
+    <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold text-navy">Дела ведут юристы с подтверждёнными регалиями</h2>
+    <div class="rule-gold mt-5"></div>
+  </div>
+
+  <!-- Замените SVG-монограммы реальными фотографиями: <img src="..." alt="ФИО, должность" class="h-full w-full object-cover"> -->
+  <div class="mt-12 grid gap-6 md:grid-cols-3">
+    <article data-reveal class="card-lift overflow-hidden rounded-2xl border border-navy/10 bg-white">
+      <div class="flex h-56 items-center justify-center bg-navy">
+        <span class="flex h-24 w-24 items-center justify-center rounded-full border border-gold/60 font-serif text-3xl text-gold-soft">ЕВ</span>
+      </div>
+      <div class="p-7">
+        <h3 class="font-serif text-lg font-semibold text-navy">Елена Воронцова</h3>
+        <p class="mt-0.5 text-sm text-indigo-brand font-medium">Руководитель налоговой практики</p>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">К. ю. н., 16 лет в налоговых спорах, в прошлом — советник государственной гражданской службы РФ 2 класса (ФНС России). Более 3 000 дел по ст. 76 НК РФ.</p>
+      </div>
+    </article>
+
+    <article data-reveal class="card-lift overflow-hidden rounded-2xl border border-navy/10 bg-white">
+      <div class="flex h-56 items-center justify-center bg-navy">
+        <span class="flex h-24 w-24 items-center justify-center rounded-full border border-gold/60 font-serif text-3xl text-gold-soft">ДС</span>
+      </div>
+      <div class="p-7">
+        <h3 class="font-serif text-lg font-semibold text-navy">Дмитрий Соболев</h3>
+        <p class="mt-0.5 text-sm text-indigo-brand font-medium">Руководитель практики банковского комплаенса</p>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">14 лет в сфере ПОД/ФТ, экс-руководитель подразделения финансового мониторинга банка из топ-20. Специализация — 115-ФЗ и межведомственная комиссия Банка России.</p>
+      </div>
+    </article>
+
+    <article data-reveal class="card-lift overflow-hidden rounded-2xl border border-navy/10 bg-white">
+      <div class="flex h-56 items-center justify-center bg-navy">
+        <span class="flex h-24 w-24 items-center justify-center rounded-full border border-gold/60 font-serif text-3xl text-gold-soft">АК</span>
+      </div>
+      <div class="p-7">
+        <h3 class="font-serif text-lg font-semibold text-navy">Андрей Ковалёв</h3>
+        <p class="mt-0.5 text-sm text-indigo-brand font-medium">Адвокат, судебная практика</p>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">Адвокат (рег. № в реестре адвокатов г. Москвы), 18 лет судебной работы. Обеспечительные меры, исполнительное производство, споры с банками в арбитражных судах.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= ОТЗЫВЫ ================= -->
+<section class="bg-navy text-white">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+    <div class="max-w-2xl" data-reveal>
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-soft">Отзывы доверителей</p>
+      <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold">Что говорят те, кто уже восстановил доступ к средствам</h2>
+      <div class="rule-gold mt-5"></div>
+    </div>
+
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      <figure data-reveal class="rounded-2xl border border-white/10 bg-white/5 p-8">
+        <blockquote class="text-sm leading-relaxed text-slate-300">«Счёт заблокировали в разгар сезона. Юристы за день установили, что причина — несданный расчёт по страховым взносам от прежнего бухгалтера, и в тот же день направили документы. Через два дня работали в обычном режиме».</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-indigo-brand/30 font-serif text-gold-soft">МЗ</span>
+          <div>
+            <p class="text-sm font-semibold">Марина З.</p>
+            <p class="text-xs text-slate-400">генеральный директор, розничная торговля</p>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure data-reveal class="rounded-2xl border border-white/10 bg-white/5 p-8">
+        <blockquote class="text-sm leading-relaxed text-slate-300">«Банк отказал в операциях по 115-ФЗ и фактически предложил закрыть счёт. Здесь не стали давить на эмоции: показали практику комиссии ЦБ по похожим делам, собрали документы и добились снятия ограничений без потери банка».</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-indigo-brand/30 font-serif text-gold-soft">ИП</span>
+          <div>
+            <p class="text-sm font-semibold">Игорь П.</p>
+            <p class="text-xs text-slate-400">учредитель, логистическая компания</p>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure data-reveal class="rounded-2xl border border-white/10 bg-white/5 p-8">
+        <blockquote class="text-sm leading-relaxed text-slate-300">«Понравился подход: сначала письменное заключение с планом и стоимостью, потом договор. Никаких обещаний "стопроцентной гарантии", только нормы и сроки. Арест по исполнительному производству сняли за неделю».</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-indigo-brand/30 font-serif text-gold-soft">СН</span>
+          <div>
+            <p class="text-sm font-semibold">Сергей Н.</p>
+            <p class="text-xs text-slate-400">индивидуальный предприниматель, строительство</p>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="mx-auto max-w-4xl px-5 lg:px-8 py-20 lg:py-28">
+  <div class="max-w-2xl" data-reveal>
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-brand">Вопросы и ответы</p>
+    <h2 class="mt-3 font-serif text-3xl md:text-4xl font-semibold text-navy">Что важно знать о блокировке счёта</h2>
+    <div class="rule-gold mt-5"></div>
+  </div>
+
+  <div class="mt-10 divide-y divide-navy/10 border-y border-navy/10" data-reveal>
+    <template x-for="(item, i) in faq" :key="i">
+      <div>
+        <button @click="faqOpen = (faqOpen === i ? null : i)"
+                class="flex w-full items-center justify-between gap-6 py-6 text-left"
+                :aria-expanded="faqOpen === i">
+          <span class="font-semibold text-navy leading-snug" x-text="item.q"></span>
+          <svg class="h-5 w-5 shrink-0 text-indigo-brand transition-transform duration-300" :class="faqOpen === i ? 'rotate-45' : ''" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M10 4v12M4 10h12" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div x-show="faqOpen === i" x-collapse.duration.350ms x-cloak>
+          <p class="max-w-measure pb-6 text-sm leading-relaxed text-ink-soft" x-text="item.a"></p>
+        </div>
+      </div>
+    </template>
+  </div>
+</section>
+
+<!-- ================= ФИНАЛЬНЫЙ CTA ================= -->
+<section id="contact" class="relative overflow-hidden bg-navy text-white">
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+    <div class="absolute -bottom-40 -right-32 h-[480px] w-[480px] rounded-full bg-indigo-brand/20 blur-3xl"></div>
+    <div class="absolute -top-32 -left-32 h-[380px] w-[380px] rounded-full bg-gold/10 blur-3xl"></div>
+  </div>
+  <div class="relative mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-28">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div data-reveal="left">
+        <h2 class="font-serif text-3xl md:text-4xl xl:text-[2.7rem] font-semibold leading-tight">Каждый день блокировки — это остановленные платежи, договорные санкции и репутационные издержки</h2>
+        <p class="mt-6 max-w-measure text-slate-300 leading-relaxed">Направьте документы на первичный анализ сегодня. В течение рабочего дня вы получите позицию профильного юриста: правовое основание блокировки, реалистичный план и сроки её снятия.</p>
+        <div class="mt-8 space-y-3 text-sm">
+          <p><a href="tel:88005553535" class="font-semibold text-white hover:text-gold-soft transition-colors">8 800 555-35-35</a><span class="text-slate-400"> — звонок по России бесплатный, ежедневно с 8:00 до 22:00 (МСК)</span></p>
+          <p><a href="mailto:info@япомогаю.рф" class="font-semibold text-white hover:text-gold-soft transition-colors">info@япомогаю.рф</a><span class="text-slate-400"> — для направления документов</span></p>
+          <p class="text-slate-400">Москва, Пресненская наб., 12, башня «Федерация» · приём по предварительной записи</p>
+        </div>
+      </div>
+
+      <div data-reveal="right" class="rounded-3xl bg-white p-8 md:p-10 text-ink shadow-2xl">
+        <template x-if="!forms.final.sent">
+          <div>
+            <h3 class="font-serif text-2xl font-semibold text-navy">Запись на консультацию</h3>
+            <p class="mt-2 text-sm text-ink-soft">Профильный юрист свяжется с вами в течение 30 минут в рабочее время.</p>
+            <form class="mt-6 space-y-4" @submit.prevent="submitForm('final')">
+              <div>
+                <label for="f-name" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Имя</label>
+                <input id="f-name" type="text" required x-model="forms.final.name"
+                       class="w-full rounded-xl border border-navy/15 bg-cream px-4 py-3.5 text-sm outline-none focus:border-indigo-brand transition-colors">
+              </div>
+              <div>
+                <label for="f-phone" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Телефон</label>
+                <input id="f-phone" type="tel" required x-model="forms.final.phone" placeholder="+7 (___) ___-__-__"
+                       class="w-full rounded-xl border border-navy/15 bg-cream px-4 py-3.5 text-sm outline-none focus:border-indigo-brand transition-colors">
+              </div>
+              <div>
+                <label for="f-msg" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-mute">Кратко о ситуации <span class="font-normal normal-case text-ink-mute">(необязательно)</span></label>
+                <textarea id="f-msg" rows="3" x-model="forms.final.message"
+                          class="w-full resize-none rounded-xl border border-navy/15 bg-cream px-4 py-3.5 text-sm outline-none focus:border-indigo-brand transition-colors"></textarea>
+              </div>
+              <button type="submit" class="btn-lift w-full rounded-xl bg-indigo-brand px-4 py-4 text-sm font-bold text-white">
+                Записаться на консультацию
+              </button>
+              <p class="text-[11px] leading-snug text-ink-mute">Отправляя форму, вы соглашаетесь с <a href="#" class="underline hover:text-ink-soft">политикой обработки персональных данных</a>. Сведения о вашей ситуации охраняются режимом конфиденциальности.</p>
+            </form>
+          </div>
+        </template>
+        <template x-if="forms.final.sent">
+          <div class="py-10 text-center">
+            <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-pale">
+              <svg class="h-8 w-8 text-indigo-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="mt-5 font-serif text-2xl font-semibold text-navy">Заявка принята</h3>
+            <p class="mt-2 text-sm text-ink-soft">Юрист свяжется с вами в течение 30 минут в рабочее время. Благодарим за доверие.</p>
+          </div>
+        </template>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-white/10 bg-navy-800 text-slate-400">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12">
+    <div class="grid gap-10 md:grid-cols-3">
+      <div>
+        <p class="font-serif text-xl font-semibold text-white">ЯПомогаю<span class="text-gold">.рф</span></p>
+        <p class="mt-3 max-w-xs text-sm leading-relaxed">Профессиональная юридическая защита высшего уровня по всей России. Налоговые споры, банковский комплаенс, судебное представительство.</p>
+      </div>
+      <div class="text-sm space-y-2.5">
+        <p class="font-semibold text-white">Контакты</p>
+        <p><a href="tel:88005553535" class="hover:text-white transition-colors">8 800 555-35-35</a></p>
+        <p><a href="mailto:info@япомогаю.рф" class="hover:text-white transition-colors">info@япомогаю.рф</a></p>
+        <p>Москва, Пресненская наб., 12</p>
+      </div>
+      <div class="text-sm space-y-2.5">
+        <p class="font-semibold text-white">Документы</p>
+        <p><a href="#" class="hover:text-white transition-colors">Политика обработки персональных данных (152-ФЗ)</a></p>
+        <p><a href="#" class="hover:text-white transition-colors">Публичная оферта</a></p>
+        <p><a href="#" class="hover:text-white transition-colors">Реквизиты</a></p>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed">
+      <p>© 2008–2026 «ЯПомогаю.рф». Информация на странице не является публичной офертой (ст. 437 ГК РФ). Результат по конкретному делу зависит от его фактических обстоятельств; приведённые сроки отражают типовую практику и не являются гарантией.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= ПЛАВАЮЩИЕ КНОПКИ ================= -->
+<div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3">
+  <button x-show="scrolled" x-transition.opacity.duration.400ms x-cloak @click="openModal('floating')"
+          class="btn-lift rounded-full bg-navy px-5 py-3.5 text-sm font-semibold text-white shadow-xl border border-white/15">
+    Записаться на консультацию
+  </button>
+  <a href="https://wa.me/78005553535" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"
+     class="wa-pulse flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-xl transition-transform duration-300 hover:scale-105">
+    <svg class="h-7 w-7 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.79h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98.99-3.63-.23-.37a9.77 9.77 0 0 1-1.5-5.22c0-5.41 4.4-9.8 9.82-9.8a9.75 9.75 0 0 1 6.94 2.87 9.75 9.75 0 0 1 2.87 6.95c0 5.4-4.4 9.8-9.8 9.8zm8.34-18.14A11.68 11.68 0 0 0 12.05.16C5.53.16.22 5.47.22 11.98c0 2.08.54 4.12 1.58 5.92L.12 24l6.25-1.64a11.8 11.8 0 0 0 5.67 1.45h.01c6.52 0 11.83-5.31 11.83-11.83 0-3.16-1.23-6.13-3.49-8.33z"/></svg>
+  </a>
+</div>
+
+<!-- ================= ПОП-АП «Бесплатная консультация 15 минут» ================= -->
+<div x-show="modalOpen" x-cloak class="fixed inset-0 z-50 flex items-center justify-center p-4"
+     role="dialog" aria-modal="true" aria-labelledby="modal-title"
+     @keydown.escape.window="closeModal()">
+  <div class="absolute inset-0 bg-navy/70 backdrop-blur-sm" @click="closeModal()"
+       x-show="modalOpen" x-transition.opacity.duration.300ms></div>
+  <div class="relative w-full max-w-md rounded-3xl bg-white p-8 shadow-2xl"
+       x-show="modalOpen"
+       x-transition:enter="transition duration-400 ease-out" x-transition:enter-start="opacity-0 translate-y-6 scale-[.98]" x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+       x-transition:leave="transition duration-200 ease-in" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0 translate-y-4">
+    <button @click="closeModal()" aria-label="Закрыть окно" class="absolute right-5 top-5 text-ink-mute transition-colors hover:text-navy">
+      <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l10 10M15 5L5 15" stroke-linecap="round"/></svg>
+    </button>
+
+    <template x-if="!forms.modal.sent">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-gold">Без оплаты и обязательств</p>
+        <h3 id="modal-title" class="mt-2 font-serif text-2xl font-semibold leading-snug text-navy">Бесплатная консультация — 15 минут с профильным юристом</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ink-soft">Определим правовое основание блокировки и первые шаги по её снятию. Разговор конфиденциален.</p>
+        <form class="mt-6 space-y-4" @submit.prevent="submitForm('modal')">
+          <div>
+            <label for="m-name" class="sr-only">Ваше имя</label>
+            <input id="m-name" type="text" required x-model="forms.modal.name" placeholder="Ваше имя"
+                   class="w-full rounded-xl border border-navy/15 bg-cream px-4 py-3.5 text-sm outline-none focus:border-indigo-brand transition-colors">
+          </div>
+          <div>
+            <label for="m-phone" class="sr-only">Телефон</label>
+            <input id="m-phone" type="tel" required x-model="forms.modal.phone" placeholder="+7 (___) ___-__-__"
+                   class="w-full rounded-xl border border-navy/15 bg-cream px-4 py-3.5 text-sm outline-none focus:border-indigo-brand transition-colors">
+          </div>
+          <button type="submit" class="btn-lift w-full rounded-xl bg-indigo-brand px-4 py-4 text-sm font-bold text-white">Получить консультацию</button>
+          <p class="text-[11px] leading-snug text-ink-mute">Нажимая кнопку, вы соглашаетесь с <a href="#" class="underline hover:text-ink-soft">политикой обработки персональных данных</a>.</p>
+        </form>
+      </div>
+    </template>
+    <template x-if="forms.modal.sent">
+      <div class="py-8 text-center">
+        <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-pale">
+          <svg class="h-8 w-8 text-indigo-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3 class="mt-5 font-serif text-2xl font-semibold text-navy">Заявка принята</h3>
+        <p class="mt-2 text-sm text-ink-soft">Юрист свяжется с вами в течение 30 минут в рабочее время.</p>
+        <button @click="closeModal()" class="mt-6 rounded-full border border-navy/15 px-6 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-cream">Закрыть</button>
+      </div>
+    </template>
+  </div>
+</div>
+
+<!-- ================= ЛОГИКА (Alpine + scroll-reveal) ================= -->
+<script>
+function pageApp() {
+  return {
+    modalOpen: false,
+    modalShownAuto: false,
+    scrolled: false,
+    faqOpen: null,
+    forms: {
+      heroCard: { name:'', phone:'', basis:'', sent:false },
+      final:    { name:'', phone:'', message:'', sent:false },
+      modal:    { name:'', phone:'', sent:false }
+    },
+    faq: [
+      { q: 'Можно ли открыть счёт в другом банке, пока действует блокировка?',
+        a: 'При приостановлении операций по решению налогового органа банки не вправе открывать организации новые счета и вклады (п. 12 ст. 76 НК РФ) — это ограничение действует во всех банках. При ограничениях по 115-ФЗ формального запрета нет, однако сведения об отказах передаются в Росфинмониторинг и Банк России, поэтому новый банк с высокой вероятностью также применит меры контроля. Корректный путь — устранение основания блокировки, а не её обход.' },
+      { q: 'В какой срок налоговая обязана разблокировать счёт после устранения причины?',
+        a: 'Не позднее одного рабочего дня, следующего за днём устранения основания: получения декларации, формирования положительного сальдо ЕНС, представления квитанции о приёме документов (п. 3.1 ст. 76 НК РФ). Если инспекция нарушает срок, на заблокированную сумму начисляются проценты в пользу налогоплательщика, а бездействие обжалуется в вышестоящий налоговый орган.' },
+      { q: 'Что делать, если банк не объясняет причину ограничений?',
+        a: 'Банк обязан по запросу клиента сообщить причины отказа в проведении операции в объёме, позволяющем подготовить возражения. Мы направляем формализованный запрос, анализируем ответ и формируем пакет обосновывающих документов. При повторном отказе позиция передаётся в межведомственную комиссию Банка России в порядке, установленном Указанием ЦБ РФ № 4760-У.' },
+      { q: 'Можно ли выплачивать зарплату с заблокированного счёта?',
+        a: 'Зависит от вида блокировки. При приостановлении по ст. 76 НК РФ платежи, предшествующие налоговым по очерёдности ст. 855 ГК РФ (в том числе заработная плата по исполнительным документам), возможны. При полном судебном аресте расходные операции недоступны до отмены меры. Точный ответ даётся после анализа решения о блокировке.' },
+      { q: 'Сколько стоит ваша работа и от чего зависит цена?',
+        a: 'Стоимость фиксируется в договоре после первичного правового анализа и зависит от основания блокировки, количества вовлечённых органов и необходимости судебных процедур. До заключения договора вы получаете письменное заключение с планом действий и итоговой ценой; скрытые платежи и «проценты от разблокированной суммы» не применяются.' },
+      { q: 'Реально ли снять ограничения за 3 дня?',
+        a: 'В типовых ситуациях по ст. 76 НК РФ (несданная отчётность, урегулированное сальдо ЕНС, нарушения ЭДО) — да: закон отводит инспекции один рабочий день на отмену решения после устранения основания, и наша задача — устранить его максимально быстро и проконтролировать исполнение. Дела по 115-ФЗ и судебным арестам объективно требуют большего времени; реалистичные сроки фиксируются в правовом заключении.' },
+      { q: 'Работаете ли вы с компаниями из регионов?',
+        a: 'Да, по всей России. Взаимодействие с региональными инспекциями и банками ведётся в электронной форме и по доверенности; личное присутствие доверителя, как правило, не требуется. Документы передаются через защищённые каналы связи.' }
+    ],
+    init() {
+      // Scroll-reveal
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+      // Плавающая кнопка после первого экрана
+      window.addEventListener('scroll', () => { this.scrolled = window.scrollY > 620; }, { passive:true });
+
+      // Отложенный поп-ап: один раз за сессию, через 26 секунд
+      setTimeout(() => {
+        if (!this.modalShownAuto && !this.modalOpen && !this.forms.modal.sent) {
+          this.modalShownAuto = true;
+          this.modalOpen = true;
+        }
+      }, 26000);
+    },
+    openModal(source) { this.modalShownAuto = true; this.modalOpen = true; },
+    closeModal() { this.modalOpen = false; },
+    submitForm(which) {
+      // Имитация отправки. Интеграция: замените на fetch() к вашему CRM/бэкенду.
+      if (which === 'modal')      { this.forms.modal.sent = true; }
+      else if (which === 'final') { this.forms.final.sent = true; }
+      else                        { this.forms.heroCard.sent = true; this.modalShownAuto = true; }
+    }
+  }
+}
+</script>
+
+</body>
+</html>
